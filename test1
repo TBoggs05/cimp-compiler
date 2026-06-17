@@ -1,0 +1,7 @@
+# file: test1
+# get() statements
+#-----------------
+start
+  get(x);
+  get(a, b, c);
+end;

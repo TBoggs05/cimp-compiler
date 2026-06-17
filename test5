@@ -1,0 +1,8 @@
+# file: test5
+# expressions
+#------------
+start
+  x = 1 + 2 * 3;
+  y = x / 4 - 5 rem 6;
+  z = (0.0123 - (y));
+end;

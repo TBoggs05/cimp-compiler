@@ -1,0 +1,7 @@
+# file: test3
+# assignment
+#------------
+start
+  month = 11;
+  year  = 2025;
+end;

@@ -1,0 +1,14 @@
+start
+
+x = 10;
+put(x);
+repeat 5 times
+
+x = 12-xy;
+put(x);
+
+end;
+
+put(x);
+
+end;

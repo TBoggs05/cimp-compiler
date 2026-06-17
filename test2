@@ -1,0 +1,8 @@
+# file: test2
+# put() statements
+#-----------------
+start
+  get(x, y, z);
+  put(x);
+  put(y, z);
+end;

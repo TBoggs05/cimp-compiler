@@ -1,0 +1,10 @@
+# file: test7
+# if with multiple stmts
+#-----------------------
+start
+  if(1 == 2)
+    x = 0;
+    y = x;
+    z = y;
+  end;
+end;

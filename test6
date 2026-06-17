@@ -1,0 +1,8 @@
+# file: test6
+# if-statement
+#--------------
+start
+  if(1 < 2)
+    x = 3;
+  end;
+end;
